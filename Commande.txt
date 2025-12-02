@@ -1,0 +1,15 @@
+Démarrer PostgreSQL (ta base SAE)
+
+Dans un terminal (cmd ou PowerShell) :
+
+cd "C:\Users\leogu\OneDrive\Bureau\cours\Semestre 5\SAE\data\db"
+docker compose up -d
+
+------------------------------------------------------------------------------------------------
+
+Lancer ton API FastAPI
+
+Dans un nouveau terminal (ou le même, mais dans le bon dossier) :
+
+cd "C:\Users\leogu\OneDrive\Bureau\cours\Semestre 5\SAE\Api"
+uvicorn main:app --reload
